@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  icons: { icon: { url: "/favicon-32.png", type: "image/png", sizes: "32x32" } },
   title: "Deep Agents Lab",
   description: "Deep Agents 核心能力交互式学习",
 };
